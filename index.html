@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин — каталог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <div class="container">
+            <h1 id="shop-title">Магазин</h1>
+            <nav>
+                <a href="index.html" class="active">Каталог</a>
+                <a href="checkout.html">Корзина / Оформление</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div class="search-block">
+            <label for="search">Поиск по названию</label>
+            <input id="search" type="search" placeholder="Введите часть названия...">
+        </div>
+
+        <section id="catalog-screen">
+            <h2>Каталог товаров</h2>
+            <div id="catalog-list" class="catalog-list"></div>
+            <p id="status" class="status"></p>
+            <p id="selected-info" class="selected-info">Корзина пуста</p>
+            <a href="checkout.html" class="btn" style="margin-top:10px; display:inline-block;">Перейти в корзину</a>
+        </section>
+
+        <section id="card-screen" class="hidden">
+            <button id="back-button" class="btn btn-secondary">← Назад в каталог</button>
+            <img id="card-image" class="card-image" src="" alt="">
+            <h2 id="card-title"></h2>
+            <p id="card-feature" class="card-feature"></p>
+            <p id="card-price" class="card-price"></p>
+            <button id="select-button" class="btn">Добавить в корзину</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">Прототип мобильного магазина · Экзамен</div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>

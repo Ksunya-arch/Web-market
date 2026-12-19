@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина и оформление</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <div class="container">
+            <h1 id="shop-title-checkout">Корзина</h1>
+            <nav>
+                <a href="index.html">Каталог</a>
+                <a href="checkout.html" class="active">Корзина / Оформление</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Оформление покупки</h2>
+
+        <div id="checkout-empty" class="card hidden">
+            <p>Корзина пуста. <a href="index.html">Вернуться в каталог</a></p>
+        </div>
+
+        <div id="cart-summary" class="card">
+            <h3>Ваш выбор:</h3>
+            <p id="cart-item-info"></p>
+            <button id="clear-cart-button" class="btn btn-secondary">Отменить выбор / Очистить корзину</button>
+        </div>
+
+        <form id="checkout-form" class="card">
+            <div class="form-group">
+                <label for="customer-name">Ваше имя:</label>
+                <input type="text" id="customer-name" required placeholder="Иван">
+            </div>
+
+            <div class="form-group">
+                <label for="customer-phone">Телефон:</label>
+                <input type="tel" id="customer-phone" required placeholder="+7 900 000-00-00">
+            </div>
+
+            <div class="form-group">
+                <label for="delivery-type">Способ доставки:</label>
+                <select id="delivery-type" required>
+                <option value="">— выберите —</option>
+                <option value="pickup">Самовывоз (0 ₽)</option>
+                <option value="courier">Курьер по городу (300 ₽)</option>
+                <option value="post">Почта России (200 ₽)</option>
+            </select>
+            </div>
+
+            <div class="form-group" id="address-group" style="display:none;">
+                <label for="customer-address">Адрес доставки:</label>
+                <input type="text" id="customer-address" placeholder="Город, улица, дом">
+            </div>
+
+            <div class="form-group">
+                <label for="quantity">Количество:</label>
+                <input type="number" id="quantity" min="1" step="1" value="1" required>
+            </div>
+
+            <button type="submit" class="btn">Подтвердить заказ</button>
+            <p id="checkout-result" class="result-message"></p>
+        </form>
+    </main>
+
+    <footer>
+        <div class="container">Прототип мобильного магазина · Экзамен</div>
+    </footer>
+
+    <script src="checkout.js" defer></script>
+</body>
+
+</html>
